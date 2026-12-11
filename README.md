@@ -245,6 +245,10 @@ Der Stromausfall im April 2025 auf der Iberischen Halbinsel hat gezeigt, wie sch
 
 ---
 
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://kit72h.monco.io/privacy.html>
+
 ## License / Licença / Licencia / Licenza / Licence / Lizenz
 
 MIT — free to use, fork, and adapt. / Livre de usar, copiar e adaptar.
